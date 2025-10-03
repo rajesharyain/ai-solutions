@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Retail Use Case — Inventory Forecasting</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">AI Solutions <span class="muted">× Bootcoding</span></h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="usecases.html">Use Cases</a>
+        <a href="casestudies.html">Case Studies</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Retail — Inventory Forecasting</h2>
+      <p><strong>Problem:</strong> Perishables waste, missed sales from stockouts, and inefficient reordering.</p>
+
+      <h3>Solution Overview</h3>
+      <p>We build a simple time-series forecasting pipeline that uses historical POS data, promotions calendar, day-of-week, and local events to predict demand per SKU for the next 7–30 days. The system suggests reorder quantities and alerts for fast-moving items.</p>
+
+      <h3>Data & Architecture</h3>
+      <ul>
+        <li>Inputs: POS/sales CSV, inventory snapshots, promotions calendar, local events (optional)</li>
+        <li>Model: Lightweight time-series model (e.g., Prophet, small LSTM or gradient boosting on engineered features)</li>
+        <li>Output: Daily SKU-level demand, reorder suggestions, and confidence bands</li>
+      </ul>
+
+      <h3>Business Impact (Example)</h3>
+      <p>Typical outcomes for small retailers after deployment:</p>
+      <ul>
+        <li>Waste reduction of 20–40% for perishables</li>
+        <li>Reduction in stockouts and lost sales</li>
+        <li>Improved vendor ordering and cashflow planning</li>
+      </ul>
+
+      <h3>Implementation Steps</h3>
+      <ol>
+        <li>Discovery & data audit (1–2 weeks)</li>
+        <li>Build prototype and validation (2–4 weeks)</li>
+        <li>Deploy a simple dashboard + alerting</li>
+        <li>Iterate and integrate with POS/ERP</li>
+      </ol>
+
+      <p><a class="btn" href="contact.html">Talk to us about a retail pilot</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 AI Solutions — In collaboration with <strong>Bootcoding</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
